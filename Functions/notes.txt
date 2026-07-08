@@ -1,0 +1,35 @@
+----------->>>>>>>function : <<<<<<<<<<<<<-----------------
+
+Syntax : def <function name>(<list of argument>):
+    #body
+
+Variation : 
+    1. No return No argument
+    2. No return with argument
+    3. With return No argument
+    4. With return With argument
+
+Call by value -- for immutable datatype (str, number,tuple,bool)
+Call by reference -- for immutable datatype(list, dict)
+
+-------------->>>>>>>>>>>>Arguments : <<<<<<<<<<<<<<<-------------------
+    1. Positional arguments
+    2. Default arguments
+    3. Keyword arguments
+    4. Multiple arguments
+    5.Multiple keyword argumnets
+
+------------------->>>>>>>>>>>>>>>Indexing : <<<<<<<<<<<<<<<<<--------------------------
+1001 1005 1009 1013 1017 (4 bytes)
+
+formula == base addr + offset * size_of_1_value = new_addr
+
+1001 + 1*4 = 1005
+
+-------->>>>>>>>>>>>>difference between method and function<<<<<<<<<<<<<<<-------------
+----Funtion is independent----------
+----Method is binded with object and cannot be called without object----------
+
+------------>>>>>>>Slicing of the string : <<<<<<<<<<<<<<<<<<<<<-----------------
+
+

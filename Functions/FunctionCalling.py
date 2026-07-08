@@ -1,4 +1,4 @@
-def update(v):   # Call by value for mutable datatype
+def update(v):   # Call by value for immutable datatype
     v =10
     print(v)
 
@@ -7,7 +7,7 @@ update(v)
 print(v)
 
 def update(lst):
-    lst[0]=21
+    lst[0]=21                   #Call by reference for mutable datatype
 
 lst = [10,20,30,40,50]
 update(lst)

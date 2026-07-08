@@ -1,0 +1,5 @@
+tupl = (1,6,9,3,2,5)
+l = sorted(tupl)
+print(l)
+l2 =sorted(tupl,reverse = True)
+print(l2)

@@ -1,39 +1,39 @@
 #1. Positional arguments
-# def profile(name,age):
-#     print(name,age)
+def profile(name,age):
+    print(name,age)
 
-# profile("Aditya",24)
+profile("Aditya",24)
 
-# print("======================================================================================")
+print("======================================================================================")
 
 #2. Default argument
-# def profile(name,age,alive="yes"):
-#     print("name : ",name)
-#     print("age : ",age)
-#     print("alive : ",name)
+def profile(name,age,alive="yes"):
+    print("name : ",name)
+    print("age : ",age)
+    print("alive : ",name)
 
-# print("======================================================================================")
+print("======================================================================================")
 
 
-# #3. Keyword argument
-# def profile(name,age):
-#      print("name : ",name)
-#      print("age : ",age)
-#      print(name,age)
+#3. Keyword argument
+def profile(name,age):
+     print("name : ",name)
+     print("age : ",age)
+     print(name,age)
 
-# profile(age=24,name="Aditya")
+profile(age=24,name="Aditya")
 
-# print("======================================================================================")
+print("======================================================================================")
 
-# #4. Multiple arguments
-# def add(*num):
-#     sum=0
-#     for i in num:
-#         sum+=i
-#     print(sum)
+#4. Multiple arguments
+def add(*num):
+    sum=0
+    for i in num:
+        sum+=i
+    print(sum)
 
-# add(5)
-# print("======================================================================================")
+add(5)
+print("======================================================================================")
 
 #5. Multiple Keyword arguments(** kwargs)
 def profile(**data):
